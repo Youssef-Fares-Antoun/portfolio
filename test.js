@@ -23,14 +23,14 @@ console.log(isPrime(17)); // true
 function reverseString(str) {
   return str.split("").reverse().join("");
 }
-console.log(reverseString("hello")); // "olleh"
+console.log(reverseString("hello"))
 
 let nums = [1, 2, 3, 4, 5, 6];
 let sumEven = nums.filter(n => n % 2 === 0).reduce((sum, n) => sum + n, 0);
 console.log(sumEven); // 12
 
 let arr = [1, 2, 3, 2, 4, 1, 5];
-let uniqueArr = [...new Set(arr)];
+let uniqueArr = [...new Set(arr)];                           //IDK
 console.log(uniqueArr); // [1, 2, 3, 4, 5]
 
 for (let i = 1; i <= 30; i++) {

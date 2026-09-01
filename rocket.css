@@ -1,0 +1,44 @@
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #0b0c10;
+  font-family: system-ui, sans-serif;
+  overflow: hidden; /* Prevents a scrollbar from appearing as the rocket leaves the screen */
+}
+
+.launch-pad {
+  display: flex;
+  flex-direction: column; /* Stacks the rocket directly above the button */
+  align-items: center;
+  gap: 30px; /* Space between rocket and button */
+}
+
+.rocket {
+  font-size: 5rem;
+  transition: transform 1.2s ease-in; /* ease-in makes it start slow and speed up */
+}
+
+button {
+  padding: 12px 24px;
+  font-size: 1.2rem;
+  font-weight: bold;
+  cursor: pointer;
+  border: none;
+  border-radius: 8px;
+  background-color: #45a29e;
+  color: #fff;
+  transition: background-color 0.2s ease;
+}
+
+button:hover {
+  background-color: #66fcf1;
+  color: #000;
+}
+
+/* This class is applied by JavaScript to trigger the movement */
+.fly-away {
+  transform: translateY(-150vh); 
+}
